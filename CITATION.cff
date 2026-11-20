@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite MissingLab if you use it. Replace team placeholders before publication."
+title: "MissingLab: A Missing-Data Workbench"
+version: 0.1.0
+type: software
+license: MIT
+authors:
+  - name: "MissingLab Project Team (placeholder)"

@@ -1,0 +1,11 @@
+student_id,age,study_hours,quiz_score,major
+S001,21,4,83,Data Science
+S002,22,,76,Computer Science
+S003,,6,92,Data Science
+S004,24,3,,Mathematics
+S005,23,5,88,
+S006,20,,71,Computer Science
+S007,,7,95,Mathematics
+S008,21,4,80,Data Science
+S009,25,2,,Computer Science
+S010,,6,90,Mathematics
